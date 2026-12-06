@@ -3,7 +3,7 @@ import { ArrowUpRight, FileText, Github, Link2, SearchCheck, Users } from 'lucid
 import SecHead from './SecHead';
 
 const IMG = `${import.meta.env.BASE_URL}images/whos-reviewing/`;
-const PAPER_URL = 'https://drive.google.com/file/d/1fHEing-NbPFnRrGC6wMqwvSyxSMEHvX5/view?usp=sharing';
+const PAPER_URL = 'https://drive.google.com/file/d/1J9Tpf1wTwN-S6UHHgdAcpHejkBjbiPIx/view';
 const REPO_URL = 'https://anonymous.4open.science/r/study_builder_peer_review_process_trace_repo';
 
 /** Group colors follow the paper's Figure 3 so the page and the figures read as one system. */
