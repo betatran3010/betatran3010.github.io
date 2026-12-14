@@ -878,7 +878,7 @@ const MemoryDetail: React.FC = () => {
       </Sec>
       <div className="xp-note mm-note mm-final">
         <span aria-hidden="true"><Hourglass /></span>
-        <div className="mm-nb"><p>Data collection is ongoing.</p></div>
+        <div className="mm-nb"><p>I have recruited over 200 participants across both studies, with data analysis planned for Spring 2027.</p></div>
       </div>
       <div className="xp-endmark" id="mm-endmark" aria-hidden="true" />
     </div>
